@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">Allows SnapBug to capture screenshots of the current screen when you tap the floating assistive ball and detect which app is currently open for organizing QA issue collections. No screen text is read or transmitted.</string>
+</resources>
